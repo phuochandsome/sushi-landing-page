@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sushi | Enjoy Delicious Sushi Food</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="#home" class="logo" aria-label="Sushi home">
+      <!-- Logo: simple sushi roll -->
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#2b2118"/>
+        <circle cx="32" cy="32" r="22" fill="#fff8f1"/>
+        <circle cx="32" cy="32" r="11" fill="#ff7a00"/>
+        <circle cx="32" cy="32" r="4" fill="#7fb069"/>
+      </svg>
+      <span>Sushi</span>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#popular">Popular</a></li>
+        <li><a href="#recently">Recently</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BODY -->
+  <main class="hero" id="home">
+    <!-- Left: content -->
+    <div class="hero-content">
+      <h1>Enjoy Delicious Sushi Food</h1>
+      <p>
+        Enjoy a good dinner with the best
+        dishes in the restaurant and improve
+        your day.
+      </p>
+      <a href="#popular" class="btn">Order Now</a>
+    </div>
+
+    <!-- Right: sushi image (inline SVG illustration) -->
+    <div class="hero-image">
+      <svg viewBox="0 0 520 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plate of salmon nigiri and maki rolls">
+        <!-- plate -->
+        <ellipse cx="260" cy="250" rx="240" ry="140" fill="#2b2118"/>
+        <ellipse cx="260" cy="240" rx="225" ry="128" fill="#fff"/>
+        <ellipse cx="260" cy="240" rx="185" ry="100" fill="#fff3e6"/>
+
+        <!-- salmon nigiri #1 -->
+        <rect x="95" y="215" width="130" height="62" rx="28" fill="#fffdf9" stroke="#e8dccd" stroke-width="3"/>
+        <path d="M82 218 Q160 170 238 218 Q240 248 220 252 Q160 232 100 252 Q80 248 82 218Z" fill="#ff8a5b"/>
+        <path d="M110 222 Q160 196 210 222" fill="none" stroke="#ffc2a3" stroke-width="5" stroke-linecap="round"/>
+        <path d="M120 236 Q160 218 200 236" fill="none" stroke="#ffc2a3" stroke-width="4" stroke-linecap="round"/>
+
+        <!-- salmon nigiri #2 -->
+        <rect x="275" y="235" width="130" height="62" rx="28" fill="#fffdf9" stroke="#e8dccd" stroke-width="3"/>
+        <path d="M262 238 Q340 190 418 238 Q420 268 400 272 Q340 252 280 272 Q260 268 262 238Z" fill="#ff8a5b"/>
+        <path d="M290 242 Q340 216 390 242" fill="none" stroke="#ffc2a3" stroke-width="5" stroke-linecap="round"/>
+        <path d="M300 256 Q340 238 380 256" fill="none" stroke="#ffc2a3" stroke-width="4" stroke-linecap="round"/>
+
+        <!-- maki rolls -->
+        <g>
+          <ellipse cx="190" cy="165" rx="52" ry="30" fill="#2b2118"/>
+          <ellipse cx="190" cy="158" rx="46" ry="26" fill="#2b2118"/>
+          <ellipse cx="190" cy="156" rx="38" ry="21" fill="#fffdf9"/>
+          <ellipse cx="190" cy="156" rx="17" ry="9" fill="#ff7a00"/>
+          <ellipse cx="190" cy="156" rx="6" ry="3.5" fill="#7fb069"/>
+        </g>
+        <g>
+          <ellipse cx="320" cy="170" rx="52" ry="30" fill="#2b2118"/>
+          <ellipse cx="320" cy="163" rx="46" ry="26" fill="#2b2118"/>
+          <ellipse cx="320" cy="161" rx="38" ry="21" fill="#fffdf9"/>
+          <ellipse cx="320" cy="161" rx="17" ry="9" fill="#ff8a5b"/>
+          <ellipse cx="320" cy="161" rx="6" ry="3.5" fill="#f4d35e"/>
+        </g>
+
+        <!-- wasabi + ginger -->
+        <ellipse cx="410" cy="190" rx="22" ry="12" fill="#7fb069"/>
+        <path d="M60 255 q18 -22 40 -6 q-8 22 -34 18z" fill="#f7b6b6"/>
+
+        <!-- chopsticks -->
+        <rect x="120" y="120" width="300" height="7" rx="3" fill="#b5835a" transform="rotate(-8 270 123)"/>
+        <rect x="130" y="136" width="300" height="7" rx="3" fill="#946744" transform="rotate(-8 280 139)"/>
+      </svg>
+    </div>
+  </main>
+
+</body>
+</html>
